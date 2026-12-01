@@ -50,7 +50,15 @@
     <div align= "center">
     <img width="380" height="36" alt="9" src="https://github.com/user-attachments/assets/854df56a-67bd-4415-ad9d-3e97a3c8cb4a" />
     <div align= "center">
-    ᵗʰᵃⁿᵏ ʸᵒᵘ !
+    @marvelous-pt
+    <div align= "center">
+    <img width="300" height="38" alt="10" src="https://github.com/user-attachments/assets/3784310b-a3c6-42e8-bdc1-c66a02a2a855" />
+    <div align= "center">
+    @juminotown
+    <div align= "center">
+    <img width="332" height="33" alt="11" src="https://github.com/user-attachments/assets/bd7001c0-2267-420a-b860-92847c0b1406" />
+    <div align= "center">
+     ᵗʰᵃⁿᵏ ʸᵒᵘ !
 
     
 
