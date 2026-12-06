@@ -1,5 +1,5 @@
 <p align="center">
-<img width="1620" height="1575" alt="tumblr_0ebeaed7b5e7da9382ad349f0c9e8214_a106736e_2048" src="https://github.com/user-attachments/assets/362b5f2f-210a-4d66-8212-48ecade749a6" />
+<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e971af9f-f386-4052-95c2-9371c57920d8" />
 
     
    <p align="center"> 
@@ -64,6 +64,7 @@
     <div align= "center">
 
 ᵗʰᵃⁿᵏ ʸᵒᵘ !
+
 
     
 
