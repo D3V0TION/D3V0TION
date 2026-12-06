@@ -58,7 +58,12 @@
     <div align= "center">
     <img width="332" height="33" alt="11" src="https://github.com/user-attachments/assets/bd7001c0-2267-420a-b860-92847c0b1406" />
     <div align= "center">
-     ᵗʰᵃⁿᵏ ʸᵒᵘ !
+    @pt-fandom
+    <div align= "center">
+    <img width="203" height="29" alt="12" src="https://github.com/user-attachments/assets/04df9c8f-a522-4f17-97d7-ee5ec77dbfdc" />
+    <div align= "center">
+
+ᵗʰᵃⁿᵏ ʸᵒᵘ !
 
     
 
