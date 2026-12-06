@@ -11,7 +11,7 @@
 <div align="center">
 <details>
   <summary>
-    $${\Large\color{#0000ff}\textbf{NOMINATION}}$$
+    $${\Large\color{#FFFFFF}\textbf{NOMINATION}}$$
   </summary>
 </p>
 <div align= "center">
