@@ -4,7 +4,7 @@
 
     
    <p align="center"> 
-     $\color{#0000ff}\textsf{Please don't close the door. Just let me talk and I'll leave. I promise. }$ 
+     $\color{#FFFFFF}\textsf{Please don't close the door. Just let me talk and I'll leave. I promise. }$ 
   <p space>
   
 <p align="center">
