@@ -1,5 +1,5 @@
 <p align="center">
-<img width="140" src="https://komarev.com/ghpvc/?username=your-github-username&label=Blesses&color=0a0901">
+<img width="140" src="https://komarev.com/ghpvc/?username=your-github-username&label=blessings&color=0a0901">
 <img width="1280" height="720" alt="immagine_2026-12-06_164619643 (1)" src="https://github.com/user-attachments/assets/502efc69-e5b6-49a9-93b9-d70010d9b340" />
 
 
