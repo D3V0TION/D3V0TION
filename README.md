@@ -5,11 +5,7 @@
 
     
    <p align="center"> 
-     $\color{#FFFFFF}\textsf{Every day, I imagine a life where I could be free. But maybe I was destined to be this way. 
-       A pawn in a game of chess. A useless piece. But a pawn can be much more. 
-       As long as I get to the end of the board, I can change for the better. 
-       I can do things that I couldn't do before. But even in the end...
-My freedom would still have been taken away from me. }$ 
+     $\color{#FFFFFF}{\textsf{maybe I was destined to be this way. A pawn in a game of chess. A useless piece.'}}$
   
   <p space>
   
