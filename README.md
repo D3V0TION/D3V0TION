@@ -6,6 +6,11 @@
     
    <p align="center"> 
      $\color{#FFFFFF}{\textsf{maybe I was destined to be this way. A pawn in a game of chess. A useless piece.'}}$
+     <p align="center">
+     🎄 PT-OF-CHRISTMAS !
+     <p align="center">
+     <img width="310" height="30" alt="naughty list" src="https://github.com/user-attachments/assets/d07566a9-d24c-4310-8213-d784a1096f42" />
+
   
   <p space>
   
