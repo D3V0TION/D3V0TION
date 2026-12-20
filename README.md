@@ -7,7 +7,7 @@
    <p align="center"> 
      $\color{#FFFFFF}{\textsf{maybe I was destined to be this way. A pawn in a game of chess. A useless piece.'}}$
      <p align="center">
-     $\color{#FFFFFF}{\textsf{I LOOVE MY WIFE BAO SO MUCH !!}}$
+     $\color{#FFFFFF}{\textsf{I LOOVE MY WIFE BAO SO MUCH !! ⊹ ࣪ ˖ ໒꒱}}$
      <p align="center">
      🎄 PT-OF-CHRISTMAS !
      <p align="center">
